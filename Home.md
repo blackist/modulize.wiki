@@ -4,5 +4,5 @@ Welcome to the modulize wiki!
 
 - [基础框架](https://github.com/blackist/modulize/wiki/%E5%9F%BA%E7%A1%80%E6%A1%86%E6%9E%B6)
 - [BRouter](https://github.com/blackist/modulize/wiki/BRouter)
-- [MVP]()
+- [MVP](https://github.com/blackist/modulize/wiki/MVP)
 - [Theme]()
